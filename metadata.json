@@ -1,0 +1,5 @@
+{
+  "name": "Habit Tracker",
+  "description": "A modern web application to track your daily habits, visualize your progress, and build strong routines. Mark habits as complete, see your streaks, and stay motivated on your self-improvement journey.",
+  "requestFramePermissions": []
+}
