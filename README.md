@@ -25,19 +25,9 @@ A modern and simple web application built with React and TypeScript to help you 
 
 - __Random Habit:__ Not sure where to start? Add a random habit for inspiration.
 
-##
-
-
-# Run and deploy your AI Studio app
-
-This contains everything you need to run your app locally.
-
-View your app in AI Studio: https://ai.studio/apps/drive/1UWZliWo8EYw94CqLhIZ3DNDtWvxGUUov
-
 ## Run Locally
 
 **Prerequisites:**  Node.js
-
 
 1. Install dependencies:
    `npm install`
