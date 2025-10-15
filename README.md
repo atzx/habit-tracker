@@ -1,6 +1,6 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+
+## Preview App Image
+![Habit Tracker Screenshot](./assets/habit-tracker-screenshot.webp)
 
 ## Description
 A modern and simple web application built with React and TypeScript to help you create, track, and maintain good habits. Visualize your progress, stay motivated with streaks, and build better daily routines.
